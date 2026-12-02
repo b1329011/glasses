@@ -1,0 +1,790 @@
+{
+ "_說明": [
+  "台北車站一樓大廳（新光三越臺北車站 1F）：只記錄相對位置（在大廳哪一側、靠近哪個門），沒有座標。",
+  "來源：新光三越臺北車站 1F 樓層看板、2026-11-26 實地照片。osm_import.py 不會動這個檔案。",
+  "side：大廳的哪一側（北＝市民大道、南＝忠孝西路、東＝中山北路、西＝承德路）。",
+  "near_doors：最近的門，第一個最近。verified=false：看板上看不清楚，依照片拍攝順序推估，實地再確認。",
+  "新增店家：在 shops 加一筆，name 寫招牌上的字，aliases 放其他寫法（英文、簡稱）。",
+  "weak_names：到處都有廣告的名字（新光三越），畫面裡有別的店或門時不拿來定位。",
+  "xy：在 1F 看板上的位置；faces：店面／門朝哪個方向開（使用者面對它時，面向的是反方向）。中島的店 faces 是 null，要靠手機羅盤才說得出左右。"
+ ],
+ "source": "新光三越臺北車站 1F 樓層看板＋實地照片（2026-11-26）",
+ "zone": {
+  "id": "H",
+  "name": "台北車站一樓大廳",
+  "where": "台北車站一樓，中間是黑白格子大廳，四周有東西南北各門",
+  "layout": "北側沿市民大道、南側沿忠孝西路是兩排店家；西側是台鐵售票處和旅客中心；東側是高鐵服務台和售票口"
+ },
+ "sides": {
+  "北": "市民大道",
+  "南": "忠孝西路",
+  "東": "中山北路",
+  "西": "承德路"
+ },
+ "help_desks": [
+  {
+   "name": "旅客中心",
+   "aliases": [
+    "旅客服務中心",
+    "Visitor Information Center",
+    "Visitor Information"
+   ],
+   "side": "西",
+   "where": "在大廳西側，台鐵售票處的南端",
+   "xy": [
+    385,
+    548
+   ],
+   "faces": "東"
+  },
+  {
+   "name": "高鐵旅客服務台",
+   "aliases": [
+    "高鐵服務台",
+    "HSR Passenger Service Counter",
+    "Passenger Service Counter"
+   ],
+   "side": "東",
+   "where": "在大廳東側，東2門附近",
+   "xy": [
+    840,
+    470
+   ],
+   "faces": "西"
+  }
+ ],
+ "doors": {
+  "北1門": {
+   "side": "北",
+   "help": "高鐵旅客服務台",
+   "xy": [
+    855,
+    190
+   ],
+   "faces": "南"
+  },
+  "北2門": {
+   "side": "北",
+   "help": "旅客中心",
+   "xy": [
+    585,
+    185
+   ],
+   "faces": "南"
+  },
+  "北3門": {
+   "side": "北",
+   "help": "旅客中心",
+   "xy": [
+    300,
+    185
+   ],
+   "faces": "南"
+  },
+  "南1門": {
+   "side": "南",
+   "help": "高鐵旅客服務台",
+   "xy": [
+    860,
+    665
+   ],
+   "faces": "北"
+  },
+  "南2門": {
+   "side": "南",
+   "help": "旅客中心",
+   "xy": [
+    600,
+    672
+   ],
+   "faces": "北"
+  },
+  "南3門": {
+   "side": "南",
+   "help": "旅客中心",
+   "xy": [
+    330,
+    690
+   ],
+   "faces": "北"
+  },
+  "東1門": {
+   "side": "東",
+   "help": "高鐵旅客服務台",
+   "xy": [
+    978,
+    285
+   ],
+   "faces": "西"
+  },
+  "東2門": {
+   "side": "東",
+   "help": "高鐵旅客服務台",
+   "xy": [
+    965,
+    425
+   ],
+   "faces": "西"
+  },
+  "東3門": {
+   "side": "東",
+   "help": "高鐵旅客服務台",
+   "xy": [
+    965,
+    555
+   ],
+   "faces": "西"
+  },
+  "西1門": {
+   "side": "西",
+   "help": "旅客中心",
+   "xy": [
+    190,
+    295
+   ],
+   "faces": "東"
+  },
+  "西2門": {
+   "side": "西",
+   "help": "旅客中心",
+   "xy": [
+    190,
+    432
+   ],
+   "faces": "東"
+  },
+  "西3門": {
+   "side": "西",
+   "help": "旅客中心",
+   "xy": [
+    190,
+    560
+   ],
+   "faces": "東"
+  }
+ },
+ "shops": [
+  {
+   "name": "OWNDAYS",
+   "aliases": [],
+   "code": "01015",
+   "side": "北",
+   "near_doors": [
+    "北3門"
+   ],
+   "verified": true,
+   "xy": [
+    215,
+    175
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "美麗市場",
+   "aliases": [],
+   "code": "01016",
+   "side": "北",
+   "near_doors": [
+    "北3門",
+    "北2門"
+   ],
+   "verified": true,
+   "xy": [
+    380,
+    177
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "三友藥妝",
+   "aliases": [
+    "Tomod's",
+    "Tomods",
+    "TOMOD'S"
+   ],
+   "code": "01017",
+   "side": "北",
+   "near_doors": [
+    "北2門"
+   ],
+   "verified": true,
+   "xy": [
+    485,
+    177
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "LOVIN",
+   "aliases": [
+    "LOVIN頂級堅果"
+   ],
+   "code": "01018",
+   "side": "北",
+   "near_doors": [
+    "北2門"
+   ],
+   "verified": true,
+   "xy": [
+    643,
+    180
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "天仁茗茶",
+   "aliases": [
+    "天仁",
+    "TenRen"
+   ],
+   "code": "01019",
+   "side": "北",
+   "near_doors": [
+    "北2門"
+   ],
+   "verified": true,
+   "xy": [
+    678,
+    180
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "HANABIWACHA",
+   "aliases": [],
+   "code": "",
+   "side": "北",
+   "near_doors": [
+    "北1門",
+    "北2門"
+   ],
+   "verified": false,
+   "xy": [
+    713,
+    180
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "OASIS MERIN",
+   "aliases": [
+    "OASIS"
+   ],
+   "code": "",
+   "side": "北",
+   "near_doors": [
+    "北1門",
+    "北2門"
+   ],
+   "verified": false,
+   "xy": [
+    748,
+    180
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "摩斯漢堡",
+   "aliases": [
+    "MOS BURGER",
+    "MOSBURGER",
+    "摩斯"
+   ],
+   "code": "01022",
+   "side": "北",
+   "near_doors": [
+    "北1門"
+   ],
+   "verified": true,
+   "xy": [
+    793,
+    181
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "麥當勞",
+   "aliases": [
+    "McDonald's",
+    "McDonalds"
+   ],
+   "code": "01023",
+   "side": "北",
+   "near_doors": [
+    "北1門",
+    "東1門"
+   ],
+   "verified": true,
+   "note": "麥當勞在大廳東北角",
+   "xy": [
+    920,
+    183
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "CHAO DA 超大",
+   "aliases": [
+    "CHAO DA"
+   ],
+   "code": "01045",
+   "side": "北",
+   "near_doors": [
+    "北3門"
+   ],
+   "verified": true,
+   "note": "在大廳北側的中島",
+   "xy": [
+    425,
+    295
+   ],
+   "faces": null
+  },
+  {
+   "name": "洪瑞珍",
+   "aliases": [],
+   "code": "01047",
+   "side": "北",
+   "near_doors": [
+    "北2門"
+   ],
+   "verified": true,
+   "note": "在大廳北側的中島",
+   "xy": [
+    530,
+    296
+   ],
+   "faces": null
+  },
+  {
+   "name": "田原香",
+   "aliases": [],
+   "code": "01050",
+   "side": "北",
+   "near_doors": [
+    "北2門"
+   ],
+   "verified": true,
+   "note": "在大廳北側的中島",
+   "xy": [
+    601,
+    285
+   ],
+   "faces": null
+  },
+  {
+   "name": "阿原",
+   "aliases": [
+    "阿原YUAN"
+   ],
+   "code": "01025",
+   "side": "東",
+   "near_doors": [
+    "東1門"
+   ],
+   "verified": true,
+   "xy": [
+    943,
+    320
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "高鐵預售票口",
+   "aliases": [
+    "HSR Advance Ticket Counter"
+   ],
+   "code": "",
+   "side": "東",
+   "near_doors": [
+    "東2門"
+   ],
+   "verified": true,
+   "xy": [
+    948,
+    500
+   ],
+   "faces": "西"
+  },
+  {
+   "name": "高鐵旅客服務台",
+   "aliases": [
+    "高鐵服務台",
+    "HSR Passenger Service Counter",
+    "Passenger Service Counter"
+   ],
+   "kind": "information",
+   "code": "",
+   "side": "東",
+   "near_doors": [
+    "東2門"
+   ],
+   "verified": true,
+   "xy": [
+    840,
+    470
+   ],
+   "faces": "西"
+  },
+  {
+   "name": "中華郵政",
+   "aliases": [
+    "郵局",
+    "Chunghwa Post"
+   ],
+   "code": "",
+   "side": "南",
+   "near_doors": [
+    "南1門"
+   ],
+   "verified": true,
+   "note": "郵局在大廳東南角",
+   "xy": [
+    940,
+    663
+   ],
+   "faces": "北"
+  },
+  {
+   "name": "玉珍齋",
+   "aliases": [
+    "玉珍"
+   ],
+   "code": "01001",
+   "side": "南",
+   "near_doors": [
+    "南1門"
+   ],
+   "verified": true,
+   "xy": [
+    810,
+    670
+   ],
+   "faces": "北"
+  },
+  {
+   "name": "郭元益",
+   "aliases": [],
+   "code": "01002",
+   "side": "南",
+   "near_doors": [
+    "南1門"
+   ],
+   "verified": true,
+   "xy": [
+    777,
+    670
+   ],
+   "faces": "北"
+  },
+  {
+   "name": "阿聰師",
+   "aliases": [],
+   "code": "01003",
+   "side": "南",
+   "near_doors": [
+    "南1門",
+    "南2門"
+   ],
+   "verified": true,
+   "xy": [
+    745,
+    670
+   ],
+   "faces": "北"
+  },
+  {
+   "name": "漢坊餅藝",
+   "aliases": [],
+   "code": "",
+   "side": "南",
+   "near_doors": [
+    "南1門"
+   ],
+   "verified": false,
+   "xy": [
+    715,
+    670
+   ],
+   "faces": "北"
+  },
+  {
+   "name": "糖村",
+   "aliases": [
+    "SUGAR&SPICE",
+    "SUGAR & SPICE",
+    "糖村SUGAR&SPICE"
+   ],
+   "code": "01006",
+   "side": "南",
+   "near_doors": [
+    "南2門"
+   ],
+   "verified": true,
+   "xy": [
+    652,
+    670
+   ],
+   "faces": "北"
+  },
+  {
+   "name": "聖保羅Q餅",
+   "aliases": [
+    "聖保羅"
+   ],
+   "code": "",
+   "side": "南",
+   "near_doors": [
+    "南2門"
+   ],
+   "verified": false,
+   "xy": [
+    683,
+    670
+   ],
+   "faces": "北"
+  },
+  {
+   "name": "頂呱呱",
+   "aliases": [
+    "TKK"
+   ],
+   "code": "01007",
+   "side": "南",
+   "near_doors": [
+    "南2門"
+   ],
+   "verified": true,
+   "xy": [
+    550,
+    679
+   ],
+   "faces": "北"
+  },
+  {
+   "name": "Chatime日出茶太",
+   "aliases": [
+    "Chatime",
+    "日出茶太"
+   ],
+   "code": "01008",
+   "side": "南",
+   "near_doors": [
+    "南2門"
+   ],
+   "verified": true,
+   "xy": [
+    517,
+    679
+   ],
+   "faces": "北"
+  },
+  {
+   "name": "Beard Papa's",
+   "aliases": [
+    "Beard Papa",
+    "BeardPapa"
+   ],
+   "code": "01012",
+   "side": "南",
+   "near_doors": [
+    "南3門"
+   ],
+   "verified": true,
+   "xy": [
+    385,
+    680
+   ],
+   "faces": "北"
+  },
+  {
+   "name": "台鐵售票處",
+   "aliases": [
+    "TR Ticket Office",
+    "Tickets Vending Machine",
+    "自動售票"
+   ],
+   "code": "",
+   "side": "西",
+   "near_doors": [
+    "西2門"
+   ],
+   "verified": true,
+   "xy": [
+    378,
+    430
+   ],
+   "faces": "東"
+  },
+  {
+   "name": "旅客中心",
+   "aliases": [
+    "旅客服務中心",
+    "Visitor Information Center"
+   ],
+   "kind": "information",
+   "code": "",
+   "side": "西",
+   "near_doors": [
+    "西2門",
+    "西3門"
+   ],
+   "verified": true,
+   "xy": [
+    385,
+    548
+   ],
+   "faces": "東"
+  },
+  {
+   "name": "鐵路警察局",
+   "aliases": [
+    "Railway Police"
+   ],
+   "kind": "police",
+   "code": "",
+   "side": "西",
+   "near_doors": [
+    "西1門"
+   ],
+   "verified": true,
+   "xy": [
+    210,
+    355
+   ],
+   "faces": "東"
+  },
+  {
+   "name": "六月初一",
+   "aliases": [
+    "JVNE"
+   ],
+   "code": "01046",
+   "side": "北",
+   "near_doors": [
+    "北2門",
+    "北3門"
+   ],
+   "verified": true,
+   "note": "在大廳北側的中島",
+   "xy": [
+    507,
+    296
+   ],
+   "faces": null
+  },
+  {
+   "name": "花田囍事",
+   "aliases": [],
+   "code": "",
+   "side": "東",
+   "near_doors": [
+    "東1門"
+   ],
+   "verified": false,
+   "xy": [
+    920,
+    320
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "快車肉乾",
+   "aliases": [],
+   "code": "",
+   "side": "東",
+   "near_doors": [
+    "東1門"
+   ],
+   "verified": false,
+   "xy": [
+    872,
+    320
+   ],
+   "faces": "南"
+  },
+  {
+   "name": "全家便利商店",
+   "aliases": [
+    "全家",
+    "FamilyMart"
+   ],
+   "code": "",
+   "side": "東",
+   "near_doors": [
+    "東1門"
+   ],
+   "verified": false,
+   "note": "一樓有兩家全家，只看到全家時會請使用者對準別的招牌",
+   "xy": [
+    950,
+    250
+   ],
+   "faces": "西"
+  },
+  {
+   "name": "全家便利商店",
+   "aliases": [
+    "全家",
+    "FamilyMart"
+   ],
+   "code": "",
+   "side": "南",
+   "near_doors": [
+    "南1門"
+   ],
+   "verified": false,
+   "xy": [
+    900,
+    640
+   ],
+   "faces": "北"
+  },
+  {
+   "name": "易遊網",
+   "aliases": [
+    "ezTravel"
+   ],
+   "code": "",
+   "side": "西",
+   "near_doors": [
+    "西1門"
+   ],
+   "verified": false,
+   "xy": [
+    220,
+    300
+   ],
+   "faces": "東"
+  },
+  {
+   "name": "雄獅旅遊",
+   "aliases": [
+    "LION TRAVEL"
+   ],
+   "code": "",
+   "side": "西",
+   "near_doors": [
+    "西1門"
+   ],
+   "verified": false,
+   "xy": [
+    220,
+    320
+   ],
+   "faces": "東"
+  }
+ ],
+ "weak_names": [
+  "新光三越"
+ ],
+ "map": {
+  "m_per_px": 0.194,
+  "up_bearing_deg": 11,
+  "note": "xy＝新光三越 1F 看板照片上的像素位置（x 往東、y 往南），用 9 個門的 OpenStreetMap 座標校正：每像素約 0.194 公尺，看板的「上」約是正北偏東 11 度。誤差約 10 公尺，只拿來說相對方向。",
+  "center": [
+   590,
+   430
+  ]
+ }
+}
